@@ -1,0 +1,6 @@
+*.venv/
+*__pycache__/
+
+*strategy_files/
+
+*.env
